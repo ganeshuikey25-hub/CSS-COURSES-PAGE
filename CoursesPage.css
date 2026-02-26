@@ -1,0 +1,95 @@
+/* ----------------------
+   Global Styles
+------------------------*/
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    margin: 0;
+    padding: 0;
+    background-color: #f9f9f9;
+    color: #333;
+}
+
+/* ----------------------
+   Header
+------------------------*/
+#courses-header.header {
+    background-color: #4CAF50;
+    color: white;
+    text-align: center;
+    padding: 50px 20px;
+}
+
+.hero-title {
+    font-size: 2.5em;
+    margin: 0;
+}
+
+/* ----------------------
+   Navigation
+------------------------*/
+#courses-nav.navigation {
+    background-color: #333;
+}
+
+.nav-list {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    margin: 0;
+    padding: 0;
+    flex-wrap: wrap;
+}
+
+.nav-item {
+    margin: 0 15px;
+}
+
+.nav-link {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    padding: 15px 10px;
+    display: inline-block;
+    transition: background 0.3s, color 0.3s;
+}
+
+.nav-link:hover {
+    background-color: #4CAF50;
+    color: white;
+    border-radius: 5px;
+}
+
+/* ----------------------
+   Main Content
+------------------------*/
+#courses-content.content {
+    max-width: 800px;
+    margin: auto;
+    padding: 40px 20px;
+}
+
+.course-section {
+    margin-bottom: 30px;
+}
+
+.course-title {
+    color: #4CAF50;
+    font-size: 1.8em;
+    margin-bottom: 10px;
+}
+
+.course-description {
+    font-size: 1.1em;
+}
+
+/* ----------------------
+   Footer
+------------------------*/
+#courses-footer.footer {
+    background-color: #333;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+}
